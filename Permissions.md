@@ -1,8 +1,10 @@
 Rankups Permissions for Commands:
 
 Core Commands:
-                                 ---
-* /ru check <Player>             --- rankup.check.base
+
+Command                           | Permission
+----------------------------------|----------------------------------------
+* /ru check <Player> | rankup.check.base
 
 Timing Module Commands:
 
