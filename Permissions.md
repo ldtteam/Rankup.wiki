@@ -4,7 +4,7 @@ Core Commands:
 
 Command                           | Permission
 ----------------------------------|----------------------------------------
-* /ru check <Player> | rankup.check.base
+/ru check <Player> | rankup.check.base
 
 Timing Module Commands:
 
