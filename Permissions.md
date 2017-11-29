@@ -2,8 +2,8 @@
 
 ###Key:
 
-Variables marked by <> are optional
-Variables marked by [] are necessary
+* Variables marked by <> are optional
+* Variables marked by [] are necessary
 
 ## Core Commands:
 
