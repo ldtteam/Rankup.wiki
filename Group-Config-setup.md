@@ -11,10 +11,10 @@ These two vars are pretty self explanatory, the `group-rank` is the rank of the 
 
 Now for the Groups section, a  little more complicated, so here goes nothing. The `groups {}` section has all your groups for your track, when a new groups.conf is added to the Rankup.conf `track-configs` a new file will be generated with all groups contained within. Make sure to delete groups you do not want people to rankup into
 
-Vars for groups:
+## Vars for groups:
 
 Var | Description
------------------
+----|------------
 `economy-money-needed` | Used by money based modules to know how much money is needed to rankup into the group.
 `group-commands-on-rankup` | These commands are run when a player is ranked up into them. Don't put your rankup commands in here (Ones that add / take groups) unless you are using a very unusual system. you don't need to include the "/" here.
 `group-enabled` | Whether the group is enabled in this track or not. if not it WILL be removed from the config on next loadup
