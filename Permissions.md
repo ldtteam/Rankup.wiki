@@ -1,6 +1,6 @@
 # Rankups Permissions for Commands:
 
-###Key:
+### Key:
 
 * Variables marked by <> are optional
 * Variables marked by [] are necessary
