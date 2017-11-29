@@ -14,7 +14,7 @@ Now for the Groups section, a  little more complicated, so here goes nothing. Th
 ## Vars for groups:
 
 Var | Description
-----|------------
+----------------|------------
 `economy-money-needed` | Used by money based modules to know how much money is needed to rankup into the group.
 `group-commands-on-rankup` | These commands are run when a player is ranked up into them. Don't put your rankup commands in here (Ones that add / take groups) unless you are using a very unusual system. you don't need to include the "/" here.
 `group-enabled` | Whether the group is enabled in this track or not. if not it WILL be removed from the config on next loadup
